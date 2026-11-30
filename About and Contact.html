@@ -149,11 +149,11 @@ footer .copy{margin-top:24px;padding-top:14px;border-top:1px solid rgba(255,255,
         </div>
         <div class="info-item">
           <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></span>
-          <div><small>Telephone</small><span class="val">(02) 8000 0000</span></div>
+          <div><small>Telephone</small><span class="val">(02) 8007 2025</span></div>
         </div>
         <div class="info-item">
           <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></span>
-          <div><small>Cellphone</small><span class="val">0900 000 0000</span></div>
+          <div><small>Cellphone</small><span class="val">0910 005 2008</span></div>
         </div>
       </div>
 
@@ -236,12 +236,12 @@ footer .copy{margin-top:24px;padding-top:14px;border-top:1px solid rgba(255,255,
     if(a.target&&a.target!=='_self') return;
     var u; try{u=new URL(a.href,location.href);}catch(x){return;}
     if(u.origin!==location.origin||!/^https?:|^file:/.test(u.protocol)) return;
-    if(u.pathname===location.pathname&&u.search===location.search) return; // same-page link
+    if(u.pathname===location.pathname&&u.search===location.search) return;
     var r=read(), now=Date.now();
-    if(r && now-r.start<DUR) return;                                  // a fade is already running: keep its clock
+    if(r && now-r.start<DUR) return;                                  
     if(live && !live.paused && !live.muted && live.volume>0){
       write({start:now,vol:live.volume,time:live.currentTime});
-      var v0=live.volume, t0=now;                                      // also fade this page's player until it unloads
+      var v0=live.volume, t0=now;
       (function f(){ var l=1-(Date.now()-t0)/DUR; if(l<=0) return; live.volume=Math.max(0,v0*l); requestAnimationFrame(f); })();
     }
   },true);
