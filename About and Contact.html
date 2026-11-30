@@ -5,12 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>About Us | LakbayGunita</title>
 <style>
-/* page basics */
 body{margin:0;font-family:system-ui,Arial,sans-serif;line-height:1.6;color:#22303c;background:#f3f6fb}
 .wrap{max-width:960px;margin:0 auto;padding:0 20px}
 a{color:inherit}
 
-/* navigation bar */
 nav{background:#3A2B24;border-bottom:1px solid rgba(255,255,255,.18)}
 nav .wrap{max-width:none;display:flex;flex-wrap:wrap;align-items:center;gap:6px 20px;padding:8px 20px}
 nav .logo{display:flex;align-items:center;text-decoration:none}
@@ -20,35 +18,28 @@ nav a.link{text-decoration:none;font-weight:600;color:#fff}
 nav a.link:hover{color:#f6c244}
 nav a.active{color:#f6c244;border-bottom:2px solid #f6c244}
 
-/* top banner with the title */
 .hero{position:relative;padding:72px 0 130px;color:#fff;background:linear-gradient(to right,#5d4a39 5%,rgba(93,74,57,.95) 20%,rgba(93,74,57,.6) 33%,rgba(93,74,57,0) 44%),url("Group Photo.jpg") right center/cover no-repeat,#06402B}
 .hero h1{font-size:clamp(2.6rem,9vw,4.5rem);line-height:1.05;margin:0 0 14px}
 .hero p{max-width:25rem;font-size:1.05rem;margin:0}
 
-/* phones: only the right side of the photo is visible, so darken the whole banner to keep the text readable */
 @media(max-width:700px){.hero{background:linear-gradient(rgba(93,74,57,.8),rgba(93,74,57,.8)),url("Group Photo.jpg") right center/cover no-repeat,#06402B}}
 
-/* wavy edge at the bottom of the banner */
 .hero::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:70px;background:#F1E4CF;
 -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 70' preserveAspectRatio='none'%3E%3Cpath d='M0 35C150 70 350 0 600 35S1050 70 1200 35V70H0Z'/%3E%3C/svg%3E") center/100% 100% no-repeat;
 mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 70' preserveAspectRatio='none'%3E%3Cpath d='M0 35C150 70 350 0 600 35S1050 70 1200 35V70H0Z'/%3E%3C/svg%3E") center/100% 100% no-repeat}
 
-/* the cream part with the team */
 .team{background:#F1E4CF;padding:8px 0 72px}
 h2{font-size:clamp(1.6rem,4vw,2.2rem);color:#06402B;margin:0 0 12px;text-align:center}
 .team .text{max-width:40rem;margin:0 auto;text-align:center}
 
-/* member cards */
 .cards{display:flex;flex-wrap:nowrap;justify-content:center;gap:0;margin-top:32px}
 .card{flex:1 1 0;min-width:0;margin:0 6px;background:#fff;border-radius:12px;box-shadow:0 2px 10px rgba(58,43,36,.12);padding:22px 10px 24px;text-align:center}
 .card img{display:block;margin:0 auto 14px;width:100%;max-width:112px;aspect-ratio:1/1;height:auto;border-radius:50%;object-fit:cover;border:3px solid #f6c244}
 .card h3{margin:0 0 4px;font-size:1.05rem;color:#3A2B24}
 .card .role{margin:0 0 10px;font-weight:700;font-size:.85rem;color:#744d30}
 .card .bio{margin:0;font-size:.82rem;color:#4a5560}
-/* small screens: let the cards wrap so they stay readable */
 @media(max-width:760px){.cards{flex-wrap:wrap}.card{flex:1 1 200px;margin:6px}}
 
-/* contact and social media */
 .contact{margin:64px auto 0;max-width:760px;text-align:center}
 .contact h2{margin:0 0 6px}
 .contact .sub{margin:0 auto 24px;max-width:30rem;font-size:.98rem;color:#4a5560}
@@ -66,7 +57,6 @@ h2{font-size:clamp(1.6rem,4vw,2.2rem);color:#06402B;margin:0 0 12px;text-align:c
 .social a{padding:9px 24px;border-radius:99px;background:#3A2B24;color:#fff;text-decoration:none;font-weight:600;font-size:.95rem;transition:background .2s,color .2s,transform .2s}
 .social a:hover{background:#f6c244;color:#1b1b1b;transform:translateY(-2px)}
 
-/* footer */
 footer{background:#7e5433;color:#dbe9ee;padding:36px 0 20px}
 footer img{display:block;width:240px;max-width:70%;height:auto;margin-bottom:10px}
 footer p{margin:0}
@@ -75,7 +65,6 @@ footer .copy{margin-top:24px;padding-top:14px;border-top:1px solid rgba(255,255,
 </head>
 <body>
 
-<!-- navigation -->
 <nav>
   <div class="wrap">
     <a class="logo" href="index.html"><img src="logo-icon.png" alt="LakbayGunita home"></a>
@@ -86,7 +75,6 @@ footer .copy{margin-top:24px;padding-top:14px;border-top:1px solid rgba(255,255,
   </div>
 </nav>
 
-<!-- banner -->
 <header class="hero">
   <div class="wrap">
     <h1>About Us</h1>
@@ -94,7 +82,6 @@ footer .copy{margin-top:24px;padding-top:14px;border-top:1px solid rgba(255,255,
   </div>
 </header>
 
-<!-- team -->
 <section class="team">
   <div class="wrap">
     <h2>Meet the team</h2>
@@ -137,7 +124,6 @@ footer .copy{margin-top:24px;padding-top:14px;border-top:1px solid rgba(255,255,
       </div>
     </div>
 
-    <!-- contact -->
     <div class="contact">
       <h2>Contact us</h2>
       <p class="sub">Questions, suggestions, or a heritage site we should feature? Reach out to us.</p>
@@ -149,7 +135,7 @@ footer .copy{margin-top:24px;padding-top:14px;border-top:1px solid rgba(255,255,
         </div>
         <div class="info-item">
           <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></span>
-          <div><small>Telephone</small><span class="val">(02) 8007 2025</span></div>
+          <div><small>Telephone</small><span class="val">(02) 8020 0725</span></div>
         </div>
         <div class="info-item">
           <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></span>
@@ -170,7 +156,6 @@ footer .copy{margin-top:24px;padding-top:14px;border-top:1px solid rgba(255,255,
   </div>
 </section>
 
-<!-- footer -->
 <footer>
   <div class="wrap">
     <img src="logo-full.png" alt="LakbayGunita">
@@ -179,7 +164,6 @@ footer .copy{margin-top:24px;padding-top:14px;border-top:1px solid rgba(255,255,
   </div>
 </footer>
 
-<!-- Script: music fade-out that carries over to the next page (8 seconds, starts at the click) -->
 <script>
 (function(){
   var KEY='lg-music-fade', DUR=8000;
@@ -189,11 +173,10 @@ footer .copy{margin-top:24px;padding-top:14px;border-top:1px solid rgba(255,255,
   var live=document.getElementById('background-music');
   var tail=null, raf=0;
 
-  // 1) Arriving on a page while a fade is still running: keep the song going and finish the fade
   var rec=read();
   if(rec && Date.now()-rec.start<DUR && !live){ startTail(rec); }
   else if(rec && Date.now()-rec.start>=DUR){ clear(); }
-  if(rec && live){ // home page has its own player and an Enter button: drop the tail when Enter is pressed
+  if(rec && live){
     var eb=document.getElementById('enter-btn');
     if(eb) eb.addEventListener('click',function(){ stopTail(); clear(); },true);
     if(Date.now()-rec.start<DUR) startTail(rec);
@@ -217,19 +200,15 @@ footer .copy{margin-top:24px;padding-top:14px;border-top:1px solid rgba(255,255,
 
   window.addEventListener('pageshow',function(ev){ if(ev.persisted&&live){ var mv=document.getElementById('music-vol'); if(mv) live.volume=mv.value/100; clear(); } });
 
-  // Home page, returning from another page: no entrance screen, so start the music here
   if(live && document.documentElement.classList.contains('lg-skip')){
     var started=false;
     function go(){ if(started) return; var p=live.play(); if(p&&p.then) p.then(function(){started=true;stopTail();clear();rm();}).catch(function(){}); else {started=true;} }
     function rm(){ ['click','keydown','touchstart'].forEach(function(t){document.removeEventListener(t,go,true);}); }
     go(); ['click','keydown','touchstart'].forEach(function(t){document.addEventListener(t,go,true);});
   }
-  // Remember that the entrance animation has been seen (home page: when Enter is pressed)
   var eb2=document.getElementById('enter-btn');
   if(eb2) eb2.addEventListener('click',function(){ try{sessionStorage.setItem('lg-entered','1');}catch(e){} },true);
 
-
-  // 2) Leaving the page: start the 8-second fade at the click, not after the next page has loaded
   document.addEventListener('click',function(e){
     if(e.defaultPrevented||e.button!==0||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey) return;
     var a=e.target.closest&&e.target.closest('a[href]'); if(!a) return;
@@ -238,7 +217,7 @@ footer .copy{margin-top:24px;padding-top:14px;border-top:1px solid rgba(255,255,
     if(u.origin!==location.origin||!/^https?:|^file:/.test(u.protocol)) return;
     if(u.pathname===location.pathname&&u.search===location.search) return;
     var r=read(), now=Date.now();
-    if(r && now-r.start<DUR) return;                                  
+    if(r && now-r.start<DUR) return;
     if(live && !live.paused && !live.muted && live.volume>0){
       write({start:now,vol:live.volume,time:live.currentTime});
       var v0=live.volume, t0=now;
